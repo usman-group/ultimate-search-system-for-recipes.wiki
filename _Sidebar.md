@@ -1,1 +1,1 @@
-[я ебал жену обамы](vk.com/rskvprd)Кастомный sidebar
+[я ебал жену обамы](vk.com)Кастомный sidebar
